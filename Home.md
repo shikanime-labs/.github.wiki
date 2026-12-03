@@ -10,6 +10,7 @@ repo that holds issue templates, workflows, and org-wide configuration.
 ## Pages
 
 - [Home](Home) — this index.
+- [Renovate](Renovate) — the org-wide Renovate preset summary; canonical doc in `docs/renovate.md`.
 
 ## Quick Pointers
 
